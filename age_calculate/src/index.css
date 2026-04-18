@@ -1,0 +1,117 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Full screen container */
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Card UI */
+.card {
+  width: 100%;
+  max-width: 400px;
+  padding: 30px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Heading */
+.card h2 {
+  margin-bottom: 20px;
+  font-size: 1.8rem;
+}
+
+/* Input */
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  margin-bottom: 15px;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #667eea;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #5a67d8;
+}
+
+/* Result */
+.result {
+  margin-top: 15px;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+/* 🔥 Responsive Breakpoints */
+
+/* 📱 Mobile (small devices) */
+@media (max-width: 480px) {
+  .card {
+    padding: 20px;
+    border-radius: 15px;
+  }
+
+  .card h2 {
+    font-size: 1.4rem;
+  }
+
+  input,
+  button {
+    font-size: 14px;
+    padding: 10px;
+  }
+
+  .result {
+    font-size: 15px;
+  }
+}
+
+/* 📲 Tablet */
+@media (min-width: 481px) and (max-width: 768px) {
+  .card {
+    max-width: 500px;
+    padding: 25px;
+  }
+
+  .card h2 {
+    font-size: 1.6rem;
+  }
+}
+
+/* 💻 Laptop / Desktop */
+@media (min-width: 769px) {
+  .card {
+    max-width: 420px;
+  }
+}
